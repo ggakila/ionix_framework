@@ -1,0 +1,20 @@
+# Ignore everything except what's in package.json "files"
+.kiro/
+.vscode/
+.git/
+.github/
+node_modules/
+docs/
+tests/
+src/
+*.log
+*.tgz
+.env
+.env.*
+coverage/
+.nyc_output/
+*.map
+tsconfig.json
+jest.config.js
+.eslintrc.js
+.gitignore
