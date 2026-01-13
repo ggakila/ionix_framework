@@ -390,5 +390,5 @@ MIT License - see the [LICENSE](LICENSE) file for details.
 
 ## Support
 
-- Email: gisorehaggai@gmail.com
+- X: @gisore_akila
 - Instagram: @gisore.io

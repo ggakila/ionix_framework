@@ -850,7 +850,7 @@ ${integrationsConfig}
       lines.push('# MongoDB Configuration');
       lines.push('MONGODB_URI=mongodb://localhost:27017/ionix');
       lines.push('# For MongoDB Atlas:');
-      lines.push('# MONGODB_URI=mongodb+srv://user:password@cluster.mongodb.net/ionix');
+      lines.push('# MONGODB_URI=mongodb+srv://<username>:<password>@<cluster>.mongodb.net/ionix');
       lines.push('');
     }
     

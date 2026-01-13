@@ -1,6 +1,6 @@
 {
   "name": "@ggakila/ionix-framework",
-  "version": "0.2.0-beta.1",
+  "version": "0.2.0-beta.2",
   "description": "TypeScript-based AI agent framework with native LLM integration, workflows, and 15+ built-in integrations (Development Preview)",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
@@ -65,7 +65,7 @@
   ],
   "author": {
     "name": "Gisore Haggai",
-    "email": "gisorehaggai@gmail.com"
+    "url": "https://x.com/gisore_akila"
   },
   "license": "MIT",
   "dependencies": {
